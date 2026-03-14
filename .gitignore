@@ -1,0 +1,19 @@
+# --- Environment Folders ---
+.myenv12/
+venv/
+.venv/
+env/
+
+# --- Python Cache ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Jupyter/VS Code Temp Files ---
+.ipynb_checkpoints/
+.vscode/
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
