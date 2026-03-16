@@ -1,0 +1,23 @@
+
+import pandas as pd
+from datetime import datetime
+
+class SleepChecker:
+    def __init__(self,sleep_input_path):
+        self.input_log_df=pd.read_csv(sleep_input_path)
+
+    def converter(self):
+        fmt="%Y-%m-%d-%H-%M-%S"
+        self.input_log_df["sleep_timestamp"] = pd.to_datetime(self.input_log_df["sleep_timestamp"], format=fmt)
+        self.input_log_df["wake_timestamp"]  = pd.to_datetime(self.input_log_df["wake_timestamp"],  format=fmt)
+
+    def duration(self):
+        self.input_log_df["duration_hours"] = ((self.input_log_df["wake_timestamp"] - self.input_log_df["sleep_timestamp"]).dt.total_seconds() / 3600).round(2)
+
+    def checker(self):
+        legit_sleep_mask=
+
+    def run(self):
+        self.converter()
+        self.duration()
+        self.checher()
